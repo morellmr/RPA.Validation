@@ -1,0 +1,4 @@
+﻿[
+	{"in_PathRules":"TestData/rules.json", "in_PathExcel":"TestData/excel.xlsx", "in_IsValid":true},
+	{"in_PathRules":"TestData/rules.json", "in_PathExcel":"TestData/excel_bad.xlsx", "in_IsValid":false}
+]

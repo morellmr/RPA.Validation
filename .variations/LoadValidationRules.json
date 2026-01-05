@@ -1,0 +1,5 @@
+﻿[
+	{"in_Filename":"TestData/rules.json", "in_IsValid":true},
+	{"in_Filename":"TestData/rules_badjson.json", "in_IsValid":false},
+	{"in_Filename":"TestData/rules_badrule.json", "in_IsValid":false}
+]

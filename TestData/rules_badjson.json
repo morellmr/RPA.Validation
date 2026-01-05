@@ -1,0 +1,34 @@
+﻿[
+  {
+    "Match": "regex",
+    "Sheet": "Sheet1",
+    "Cell": "B1",
+    "Value": "^\\d{1,2}\\.\\d{1,2}\\.\\d{4}$",
+    "Description": "Fecha dd.MM.yyyy"
+  },
+  {
+    "Match": "regex",
+    "Sheet": "Sheet1",
+    "Cell": "B2",
+    "Value": "^[^@]+@[^@]+\\.[^@]+",
+    "Description": "Email"
+  }
+  {
+    "Match": "exact",
+    "Sheet": "Sheet1",
+    "Cell": "A4",
+    "Value": "Expediente"
+  },
+  {
+    "Match": "exact",
+    "Sheet": "Sheet1",
+    "Cell": "B4",
+    "Value": "Nombre"
+  },
+  {
+    "Match": "exact",
+    "Sheet": "Sheet1",
+    "Cell": "C4",
+    "Value": "Apellido 1"
+  }
+]

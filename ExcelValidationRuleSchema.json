@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExcelValidationRules",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "Match": {
+        "type": "string",
+        "enum": ["exact", "regex"],
+        "description": "Defines how the value should be matched."
+      },
+      "Sheet": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Name of the sheet where the rule applies."
+      },
+      "Cell": {
+        "type": "string",
+        "pattern": "^[A-Z]+[0-9]+$",
+        "description": "Cell reference (e.g., A1)."
+      },
+      "Value": {
+        "type": "string",
+        "description": "Expected value or regex pattern."
+      },
+      "Description": {
+        "type": "string",
+        "description": "Human-readable description of the rule."
+      }
+	},
+	"required": ["Match", "Sheet", "Cell", "Value"],
+    "additionalProperties": false
+    }
+}

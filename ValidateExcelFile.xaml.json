@@ -1,0 +1,57 @@
+{
+  "DisplayName": "Validate Excel File",
+  "Tooltip": "Checks whether an Excel file conforms to a provided set of validation rules.",
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "PathExcel",
+      "DisplayName": "File",
+      "Category": null,
+      "Tooltip": "Path to the Excel file to validate.",
+      "Placeholder": "Path to the Excel file to validate.",
+      "Widget": "TextComposer",
+      "IsRequired": true,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "ValidationRules",
+      "DisplayName": "Validation Rules",
+      "Category": null,
+      "Tooltip": "List of validation rules to test the file against.",
+      "Placeholder": "List of validation rules to test the file against.",
+      "Widget": null,
+      "IsRequired": true,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "IsValid",
+      "DisplayName": "Valid",
+      "Category": "Output",
+      "Tooltip": "Indicates whether the file passes all validation rules.",
+      "Placeholder": "Indicates whether the file passes all validation rules.",
+      "Widget": "Toggle",
+      "IsRequired": false,
+      "IsPrincipal": false,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "FailedRules",
+      "DisplayName": "Failed Rules",
+      "Category": "Output",
+      "Tooltip": "Collection of rules that do not pass validation.",
+      "Placeholder": "Collection of rules that do not pass validation.",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": false,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

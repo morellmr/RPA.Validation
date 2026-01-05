@@ -1,0 +1,33 @@
+{
+  "DisplayName": "Load Validation Rules",
+  "Tooltip": "Loads a set of validation rules in JSON format.",
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "TextRules",
+      "DisplayName": "Input",
+      "Category": null,
+      "Tooltip": "JSON string containing the rules to be loaded.",
+      "Placeholder": "JSON string containing the rules to be loaded.",
+      "Widget": "TextComposer",
+      "IsRequired": true,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": []
+    },
+    {
+      "Name": "RulesList",
+      "DisplayName": "Output to",
+      "Category": "Output",
+      "Tooltip": "List of validation rules.",
+      "Placeholder": "List of validation rules.",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": false,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

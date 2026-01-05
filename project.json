@@ -1,0 +1,71 @@
+{
+  "name": "RPA.Validation",
+  "projectId": "00d74691-f9d0-4c15-a26c-c82a306d6bb8",
+  "description": "Implements file validation functionalities",
+  "main": "NewActivity.xaml",
+  "dependencies": {
+    "JsonSchema.Net": "5.5.1",
+    "UiPath.Excel.Activities": "2.24.4",
+    "UiPath.System.Activities": "23.10.6",
+    "UiPath.Testing.Activities": "23.10.1"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "23.10.6.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "DataContract",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Library",
+    "libraryOptions": {
+      "includeOriginalXaml": false,
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "c9a1923f-5e67-4765-9cba-954cfe2bee00",
+        "dataVariationFilePath": ".variations\\LoadValidationRules.json",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "LoadValidationRules_TC.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "6cff296a-d9f3-49d8-a979-acb23df2da3d",
+        "dataVariationFilePath": ".variations\\ValidateExcelFile.json",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "ValidateExcelFile_TC.xaml"
+      }
+    ],
+    "modernBehavior": true,
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}
